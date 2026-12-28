@@ -1,5 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="34" height="39" viewBox="0 0 34 39">
-  <g id="button" transform="translate(-1273 -137)">
-    <text id="close" transform="translate(1290 170)" fill="#2b2a2c" font-size="39" font-family="FontAwesome" letter-spacing="0.05em"><tspan x="-16.714" y="0"></tspan></text>
-  </g>
+<svg fill="#000000" version="1.1" id="modal-close" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="34px" height="34px" viewBox="0 0 93.934 93.934" xml:space="preserve"><path d="M80.178,13.757c-18.341-18.342-48.08-18.342-66.421,0c-18.342,18.341-18.342,48.08,0,66.421 c18.341,18.342,48.08,18.342,66.421,0C98.52,61.836,98.52,32.098 80.178,13.757z M71.576,61.737l-9.838,9.838l-14.771-14.77 l-14.771,14.77l-9.838-9.838l14.77-14.771l-14.77-14.771l9.838-9.838l14.771,14.771l14.771-14.771l9.838,9.838l-14.77,14.772 L71.576,61.737z"/>
 </svg>
