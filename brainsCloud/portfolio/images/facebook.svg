@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
-  <g id="facebook" transform="translate(-189 -346)">
-    <rect id="bg" width="41" height="41" transform="translate(189 346)" fill="#3a5898"/>
-    <text id="facebook-2" data-name="facebook" transform="translate(202 376)" fill="#fff" font-size="23" font-family="FontAwesome"><tspan x="0" y="0"></tspan></text>
-  </g>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="41" height="41">
+	<defs>
+		<image  width="41" height="41" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApBAMAAABaTh3FAAAAAXNSR0IB2cksfwAAADBQTFRFOVeXXnerwcre8/T4////d4y4a4GxRWKenKvLUmykqLXRtMDYzdXl2t/r5uryOVeXegs6XgAAABB0Uk5T/////////////////////romggIAAABsSURBVHicY2TABhiHmSijkuLb8xiiIR8YmHahi7LrCmARZbVneJJYji7KYcO2DdM2DhuWHUSKioXeZJdmnIkmeqQBSDDvxCb65wA20R4DNNE1SmVcdVcSKHDZIBZla/pXhSmKAgax6H8sgh8BQQUjGq9WkqEAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+	</style>
+	<g id="top">
+		<g id="left_side">
+			<g id="buttons_social media">
+				<use id="Fb" href="#img1" x="0" y="0"/>
+			</g>
+		</g>
+	</g>
 </svg>

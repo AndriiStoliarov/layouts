@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
-  <g id="instagram" transform="translate(-296 -346)">
-    <path id="bg" d="M0,0H41V41H0Z" transform="translate(296 346)" fill="#13578a"/>
-    <text id="instagram-2" data-name="instagram" transform="translate(305 377)" fill="#fff" font-size="26" font-family="FontAwesome"><tspan x="0" y="0"></tspan></text>
-  </g>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="41" height="41">
+	<defs>
+		<image  width="41" height="41" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAMAAACfvvDEAAAAAXNSR0IB2cksfwAAADZQTFRFE1eJImKQe6G9xNXh8PT4////4erwtcrabJa1P3efXYyuToGnpsDTMWyYiavEl7XL09/pE1eJp2595AAAABJ0Uk5T///////////////////////+uLpgCQAAARdJREFUeJztlM1yhCAQhGfAP0Q3yfs/ZXQNIOJk1GwWV2P2kIOHTJVVDH7aLdAiPFv4T56BRES+vsYhQUc/kMXwoIDS7JKlByGxu90ogxeUmh0SJUq7fmflxrBDFiGa5srH1Egs2i15MaqZByqFq24hQeGY/tiSUmSTRxRiNt2opKXvp3dIfOmoEKOD2coRWTn9zquoPE7MAYkJLN9QeuwPSd3fFiAF/0ekGiZRrtr+QkJGYZy6fMyvxyRvfh6MtoJUe0zyps7dcjb2ycotujX1pKmheG5NCjk5W9drl3VbsraztbhKTwNsSZbCtItBzsBdPCb5cHB6oh4h9rNKzsXGEQNt4ww8ZKy+q4FYuz7RP+TM5Nuz5CcWn4g7lZuYOAAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+	</style>
+	<g id="top">
+		<g id="left_side">
+			<g id="buttons_social media">
+				<use id="Instagram" href="#img1" x="0" y="0"/>
+			</g>
+		</g>
+	</g>
 </svg>

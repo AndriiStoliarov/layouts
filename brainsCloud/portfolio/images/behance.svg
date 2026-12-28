@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
-  <g id="behance" transform="translate(-139 -346)">
-    <rect id="bg" width="41" height="41" transform="translate(139 346)" fill="#1869ff"/>
-    <text id="behance-2" data-name="behance" transform="translate(146 376)" fill="#fff" font-size="23" font-family="FontAwesome"><tspan x="0" y="0"></tspan></text>
-  </g>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="41" height="41">
+	<defs>
+		<image  width="41" height="41" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAMAAACfvvDEAAAAAXNSR0IB2cksfwAAADZQTFRFF2n/mb3/xdn/bqH/////4uz/NHz/UY//i7T/ttD/YJj/8Pb/fav/JnL/0+P/Q4X/qMf/F2n/c+24mQAAABJ0Uk5T///////////////////////+uLpgCQAAAOtJREFUeJztk9FygyAQRS+CxGCctv//k+3oGFYRAmtNnVSYPHam4YFd4Hh3rwwCzw7xIv81KbYkVEuZrKqfLTHF+bSe2BKJ+hqnxnHujkjvYzSC9sfH1ZlkLSa1dphNXyTFDHSDTKuTowPSpE3XEPS49m1iRPuVd9QMgBQwdtoKZL2HBXVg5RQ30cfq0sZPJCmAuz4TlM046jzhct3dU5bkTMVUbb1QQdP7ltb+tIDuM38pVMn9+wDf9uhswPk3eR8m9ElZLHtDR2StosrbGHhx+cQDKevvZJYTx27UhKDvl/lH3tGLLJIfz5I3bdBhO1wZRv4AAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+	</style>
+	<g id="top">
+		<g id="left_side">
+			<g id="buttons_social media">
+				<use id="Be" href="#img1" x="0" y="0"/>
+			</g>
+		</g>
+	</g>
 </svg>

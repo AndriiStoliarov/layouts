@@ -1,6 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
-  <g id="dribbble" transform="translate(-348 -346)">
-    <path id="bg" d="M0,0H41V41H0Z" transform="translate(348 346)" fill="#e51a68"/>
-    <text id="dribbble-2" data-name="dribbble" transform="translate(358 376)" fill="#fff" font-size="25" font-family="FontAwesome"><tspan x="0" y="0"></tspan></text>
-  </g>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="41" height="41">
+	<defs>
+		<image  width="41" height="41" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAMAAACfvvDEAAAAAXNSR0IB2cksfwAAADNQTFRF5Rpo5yhx7FOO73Ch97fQ////7WKX/OLs+MbZ8o209anG/fH29Jq96kWE+tTj8H+q6Dd7cVXlEwAAAUdJREFUeJztlNtuwyAMhm0gJKFdm/d/yp7WhINhhqRS27CqN5MmbblJsD7/v20gCO8++E/+OImY0hukxBJKiV6TGiOzWdaJ5F6QxovGCpe9pYrt5VvS+GZMWzsT2NIDek/q1Fw5oiNFXn1EcOiqJBp5ym8hhQXYBylGsFVyfy1aAAoVdWOiJEWkGrmzswLuuIa58xanGtmkiJoHmYVTWFr0FVLIuS1CMh4+y6IPm0ONNGfYnPPnMJFgZU6lpfQncpnJ4NhSZzIQdOc1iUqNsyPIKKjYbm2tTmhbHidK7C+898Icb6E12QcuqqO8T2wgp1L6sUYOnqatnUvgDPbd0TXVSBZNWBQXA+PvJB/PkkII6TYJhf6Wtia5Hdkdlklo9wA+n/leuN5bULIZtTrCCxKG4MuuCDE93brK3RxO+cKtwr/vH/JXyC+shooqvxBA2QAAAABJRU5ErkJggg=="/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+	</style>
+	<g id="top">
+		<g id="left_side">
+			<g id="buttons_social media">
+				<g id="Dribbble">
+					<use id="dribbble" href="#img1" x="0" y="0"/>
+				</g>
+			</g>
+		</g>
+	</g>
 </svg>

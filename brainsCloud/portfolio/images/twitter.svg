@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="41" height="41" viewBox="0 0 41 41">
-  <g id="twitter" transform="translate(-243 -346)">
-    <path id="bg" d="M0,0H41V41H0Z" transform="translate(243 346)" fill="#56acef"/>
-    <text id="twitter-2" data-name="twitter" transform="translate(252 377)" fill="#fff" font-size="25" font-family="FontAwesome"><tspan x="0" y="0"></tspan></text>
-  </g>
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" width="41" height="41">
+	<defs>
+		<image  width="41" height="41" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACkAAAApCAMAAACfvvDEAAAAAXNSR0IB2cksfwAAADNQTFRFVqzvdrzygMHzYbHw1er7////q9b3i8b09Pr+3+/8lsv1a7bxoND2v+D5yuX66vX9tdv4d6eZUAAAAM1JREFUeJzt0tsOgyAMBuCWooi6Ze//mEvUiSBThwYNNbvcEv8rDp9QAYRvg5f8X4kI6FiJfm0RzhNolDcpqbBfqbbhi164hMw9+X5plUMYkiCahKwnVozzzO21VrHtspPVUlNhrLt3YciN6T/KwwKk2nOZF2Z3LrxECccMkJQgj/fgLSM/5x0laxkJpeziLg2Ok3XPLnl8IY8m6ugn8BIw2y5aGv4tTRHKpmEsSRsltsrQAHASiHSAVAwNnMgplZ2uXnb+yBJ18rnk78s3IiA/KtKvv5QAAAAASUVORK5CYII="/>
+	</defs>
+	<style>
+		tspan { white-space:pre } 
+	</style>
+	<g id="top">
+		<g id="left_side">
+			<g id="buttons_social media">
+				<use id="Twitter" href="#img1" x="0" y="0"/>
+			</g>
+		</g>
+	</g>
 </svg>
